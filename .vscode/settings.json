@@ -1,0 +1,8 @@
+{
+    "editor.fontSize": 20,
+    "terminal.integrated.fontSize": 20,
+    "editor.mouseWheelZoom": true,
+    "editor.wordWrap": "on",
+    "chat.editor.fontSize": 20,
+    "chat.editor.wordWrap": "on"
+}
