@@ -1,4 +1,4 @@
-const navToggle = document.querySelector(".nav-toggle");
+-const navToggle = document.querySelector(".nav-toggle");
 const primaryNav = document.querySelector(".primary-nav");
 const toast = document.querySelector(".toast");
 let toastTimeout;

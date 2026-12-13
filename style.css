@@ -1,10 +1,10 @@
 :root {
   color-scheme: light;
-  --paper: #f3f0e7;
-  --ink: #2d3029;
-  --muted: #777970;
-  --green: #4f5748;
-  --line: #cfcdc1;
+  --paper: #f8f1e5;
+  --ink: #3b2b24;
+  --muted: #806858;
+  --green: #76503a;
+  --line: #dcc7ad;
   --serif: "Noto Serif TC", Georgia, serif;
   --sans: "DM Sans", "Noto Serif TC", sans-serif;
 }
@@ -41,7 +41,7 @@ button { font: inherit; }
   width: 39px;
   height: 39px;
   place-items: center;
-  border: 1px solid rgba(89, 98, 82, .55);
+  border: 1px solid rgba(118, 80, 58, .55);
   border-radius: 0;
   color: var(--green);
   font-family: var(--serif);
@@ -50,20 +50,20 @@ button { font: inherit; }
 .brand-name { font-family: var(--serif); font-size: 15px; font-weight: 600; letter-spacing: .08em; }
 .brand-name small { display: block; margin-top: 3px; font-family: var(--sans); font-size: 8px; font-weight: 500; letter-spacing: .17em; }
 .primary-nav { display: flex; gap: 43px; margin-left: 55px; }
-.primary-nav a { color: #55564e; font-size: 12px; transition: color .2s ease; }
-.primary-nav a:hover, .text-link:hover { color: #81765f; }
+.primary-nav a { color: #715646; font-size: 12px; transition: color .2s ease; }
+.primary-nav a:hover, .text-link:hover { color: #b26d43; }
 .header-order { display: flex; align-items: center; gap: 21px; padding: 12px 0 12px 20px; border-left: 1px solid var(--line); font-size: 12px; }
 .header-order span { font-size: 16px; }
 .nav-toggle { display: none; }
 
-.hero { position: relative; min-height: 610px; height: min(680px, calc(100vh - 88px)); overflow: hidden; background: #d5d1c3; }
+.hero { position: relative; min-height: 610px; height: min(680px, calc(100vh - 88px)); overflow: hidden; background: #d8b58f; }
 .hero-image {
   position: absolute;
   inset: 0;
-  background-image: linear-gradient(90deg, rgba(243,240,231,.99) 0%, rgba(243,240,231,.94) 30%, rgba(243,240,231,.18) 58%, rgba(243,240,231,.03) 100%), url("zen-tea-hero.jpg");
+  background-image: linear-gradient(90deg, rgba(248,241,229,.99) 0%, rgba(248,241,229,.94) 30%, rgba(221,177,126,.22) 58%, rgba(221,177,126,.05) 100%), url("zen-tea-hero.jpg");
   background-position: center, 72% 58%;
   background-size: cover;
-  filter: saturate(.42) contrast(.93) sepia(.12);
+  filter: saturate(.58) contrast(.92) sepia(.22);
 }
 .hero-copy { position: relative; z-index: 1; width: min(570px, 60%); padding: 132px 0 0 12.2%; }
 .hero-copy::before {
@@ -73,21 +73,21 @@ button { font: inherit; }
   top: 84px;
   width: 1px;
   height: 430px;
-  background: rgba(79,87,72,.16);
+  background: rgba(118,80,58,.18);
 }
-.eyebrow { margin: 0 0 24px; color: #7d786b; font-family: var(--sans); font-size: 9px; font-weight: 600; letter-spacing: .19em; }
+.eyebrow { margin: 0 0 24px; color: #9a795f; font-family: var(--sans); font-size: 9px; font-weight: 600; letter-spacing: .19em; }
 .hero .eyebrow { display: flex; align-items: center; gap: 10px; }
-.hero .eyebrow span { width: 24px; height: 1px; background: #98927e; }
+.hero .eyebrow span { width: 24px; height: 1px; background: #b78c68; }
 h1, h2, h3, p { margin-top: 0; }
 .hero h1 { margin: 0; font-family: var(--serif); font-size: clamp(44px, 5vw, 66px); font-weight: 500; letter-spacing: .14em; line-height: 1.58; }
-h1 em, h2 em { color: #81765f; font-style: normal; }
-.hero-description { margin: 17px 0 27px; color: #66655d; font-family: var(--serif); font-size: 14px; letter-spacing: .07em; line-height: 2; }
+h1 em, h2 em { color: #b16f47; font-style: normal; }
+.hero-description { margin: 17px 0 27px; color: #745847; font-family: var(--serif); font-size: 14px; letter-spacing: .07em; line-height: 2; }
 .button { display: inline-flex; align-items: center; justify-content: space-between; gap: 39px; min-width: 174px; padding: 15px 19px; border-radius: 0; font-size: 11px; letter-spacing: .16em; transition: transform .35s ease, background .35s ease; }
 .button:hover { transform: translateY(-2px); }
 .button-dark { background: var(--green); color: #fff; }
-.button-dark:hover { background: #293328; }
+.button-dark:hover { background: #563725; }
 .button span { font-size: 16px; }
-.hero-note { display: flex; align-items: center; gap: 11px; margin-top: 48px; color: #77766c; font-family: var(--serif); font-size: 10px; letter-spacing: .1em; }
+.hero-note { display: flex; align-items: center; gap: 11px; margin-top: 48px; color: #856852; font-family: var(--serif); font-size: 10px; letter-spacing: .1em; }
 .note-line { width: 34px; height: 1px; background: #a7a295; }
 .hero-side-label { position: absolute; right: 35px; top: 50%; color: rgba(255,255,255,.82); font-size: 9px; letter-spacing: .2em; writing-mode: vertical-rl; }
 .scroll-cue { position: absolute; bottom: 30px; left: 7.2%; display: flex; align-items: center; gap: 11px; color: #79776f; font-size: 8px; letter-spacing: .16em; }
@@ -98,34 +98,34 @@ h1 em, h2 em { color: #81765f; font-style: normal; }
 .intro .eyebrow { margin-bottom: 17px; }
 .intro h2, .section-heading h2, .visit-copy h2 { margin: 0; font-family: var(--serif); font-size: 29px; font-weight: 500; letter-spacing: .1em; line-height: 1.8; }
 .intro-copy { max-width: 390px; padding-top: 21px; }
-.intro-copy p { margin-bottom: 18px; color: #75736c; font-family: var(--serif); font-size: 12px; letter-spacing: .04em; line-height: 2.2; }
+.intro-copy p { margin-bottom: 18px; color: #806858; font-family: var(--serif); font-size: 12px; letter-spacing: .04em; line-height: 2.2; }
 .text-link { display: inline-flex; gap: 16px; align-items: center; color: var(--green); font-size: 10px; letter-spacing: .07em; transition: color .2s ease; }
 .text-link span { font-size: 15px; }
-.intro-stamp { position: absolute; right: 1%; bottom: 23px; width: 72px; height: 72px; display: grid; place-items: center; border: 1px solid rgba(79,87,72,.22); border-radius: 50%; color: #aaa99a; font-family: var(--sans); font-size: 8px; font-weight: 700; letter-spacing: .16em; line-height: 1.7; text-align: center; transform: rotate(-3deg); }
-.intro-stamp span { color: #898b7e; }
+.intro-stamp { position: absolute; right: 1%; bottom: 23px; width: 72px; height: 72px; display: grid; place-items: center; border: 1px solid rgba(154,95,58,.32); border-radius: 50%; color: #b58a69; font-family: var(--sans); font-size: 8px; font-weight: 700; letter-spacing: .16em; line-height: 1.7; text-align: center; transform: rotate(-3deg); }
+.intro-stamp span { color: #9d7253; }
 
-.menu-section { padding: 78px 0 91px; background: #eeece3; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.menu-section { padding: 78px 0 91px; background: #f2e6d3; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .section-heading { display: flex; align-items: end; justify-content: space-between; margin-bottom: 35px; }
 .section-heading .eyebrow { margin-bottom: 9px; }
 .section-heading h2 { font-size: 25px; }
 .menu-all-link { margin: 0 2px 8px 0; }
 .product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px 22px; }
 .product-card { min-width: 0; }
-.product-image { position: relative; display: block; aspect-ratio: 1 / 1.12; overflow: hidden; background: #dcdacf; filter: saturate(.82); }
-.product-image img { width: 100%; height: 100%; object-fit: cover; filter: sepia(.08) contrast(.94); transition: transform .7s ease, filter .7s ease; }
+.product-image { position: relative; display: block; aspect-ratio: 1 / 1.12; overflow: hidden; background: #d8b994; filter: saturate(.88); }
+.product-image img { width: 100%; height: 100%; object-fit: cover; filter: sepia(.16) saturate(.92) contrast(.94); transition: transform .7s ease, filter .7s ease; }
 .product-image:hover img { transform: scale(1.025); filter: sepia(.02) contrast(.98); }
 .product-tag { position: absolute; top: 13px; left: 13px; padding: 7px 10px; border-radius: 0; background: var(--green); color: #f7f5ed; font-size: 9px; letter-spacing: .12em; }
 .product-tag-light { background: rgba(244,241,232,.94); color: var(--ink); }
 .product-info { display: flex; justify-content: space-between; gap: 8px; padding: 15px 0 0; }
 .product-info h3 { margin-bottom: 6px; font-family: var(--serif); font-size: 13px; font-weight: 600; letter-spacing: .05em; }
-.product-info p { margin: 0; color: #89867d; font-size: 9px; }
+.product-info p { margin: 0; color: #927461; font-size: 9px; }
 .product-buy { display: flex; flex-direction: column; align-items: flex-end; justify-content: space-between; min-height: 46px; white-space: nowrap; }
 .product-buy > span { font-size: 10px; }
-.add-button { display: grid; width: 24px; height: 24px; place-items: center; padding: 0; border: 1px solid #babdaf; border-radius: 0; background: transparent; color: var(--green); font-size: 17px; line-height: 1; cursor: pointer; transition: background .35s ease, color .35s ease; }
+.add-button { display: grid; width: 24px; height: 24px; place-items: center; padding: 0; border: 1px solid #c9a88a; border-radius: 0; background: transparent; color: var(--green); font-size: 17px; line-height: 1; cursor: pointer; transition: background .35s ease, color .35s ease; }
 .add-button:hover { background: var(--green); color: #fff; }
 
-.visit-section { display: grid; grid-template-columns: 1fr 1fr; min-height: 470px; background: #454c40; color: #f3f0e7; }
-.visit-image { min-height: 470px; background: url("zen-shop.jpg") center / cover; filter: saturate(.48) contrast(.9) sepia(.1); }
+.visit-section { display: grid; grid-template-columns: 1fr 1fr; min-height: 470px; background: #704735; color: #fff7e9; }
+.visit-image { min-height: 470px; background: url("zen-shop.jpg") center / cover; filter: saturate(.58) contrast(.92) sepia(.18); }
 .visit-copy { align-self: center; width: min(465px, 78%); padding: 68px 0 68px 12%; }
 .visit-copy .eyebrow { color: #c4beae; }
 .visit-copy h2 { margin-bottom: 16px; font-size: 30px; }
@@ -174,7 +174,7 @@ h1 em, h2 em { color: #81765f; font-style: normal; }
   .primary-nav.is-open { display: flex; }
   .primary-nav a { padding: 13px 0; border-bottom: 1px solid var(--line); }
   .hero { height: 650px; min-height: 0; max-height: calc(100svh - 72px); }
-  .hero-image { background-image: linear-gradient(90deg, rgba(243,240,231,.97), rgba(243,240,231,.84) 58%, rgba(243,240,231,.28)), url("zen-tea-hero.jpg"); background-position: center, 70% center; }
+  .hero-image { background-image: linear-gradient(90deg, rgba(248,241,229,.97), rgba(248,241,229,.84) 58%, rgba(221,177,126,.28)), url("zen-tea-hero.jpg"); background-position: center, 70% center; }
   .hero-copy { width: 100%; padding: 112px 7% 0; }
   .hero h1 { font-size: clamp(42px, 11vw, 58px); }
   .hero-description { font-size: 12px; }
